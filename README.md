@@ -1,28 +1,31 @@
-# Custom Keyboard Collective | Django QA Automation Showcase [![Coverage Status](https://coveralls.io/repos/github/acostajs/keyboard-collective-qa-showcase/badge.svg)](https://coveralls.io/github/acostajs/keyboard-collective-qa-showcase)
+# Custom Keyboard Collective [![Coverage Status](https://coveralls.io/repos/github/acostajs/custom-keyboard-collective/badge.svg)](https://coveralls.io/github/acostajs/custom-keyboard-collective)
 
-A Django e-commerce application built to showcase modern **Software QA and Test Automation** practices. 
+A full stack **Django** app for people who love custom mechanical keyboards.
 
-The project demonstrates how to build and maintain a reliable Python application using automated testing, continuous integration, static analysis, and performance testing. It includes a complete testing strategy covering unit, integration, API, smoke, and end-to-end testing.
+Today it's a community-driven shop: members browse keyboards and gear, buy with **Stripe**, and share reviews that others can vote on, comment on and flag for moderation. The project is now growing into a **social network for keyboard enthusiasts**, where builds, reviews and conversations are the center of the app.
 
-The project environment, dependencies, and virtual environments are managed with **Astral uv** for fast and reproducible development.
+Every feature ships with tests: unit, integration, API, end-to-end with Playwright, smoke and Locust load tests, all running in CI across several Python versions.
+
+🌐 Project page: [acostajs.github.io/pages/custom-keyboard-collective.html](https://acostajs.github.io/pages/custom-keyboard-collective.html)
 
 ---
 
-# What This Project Demonstrates
+# Features
 
-This repository highlights my experience with:
+* Member accounts with registration and login
+* Product catalog organized by category
+* Reviews with voting, comments and moderation flags
+* Shopping cart and Stripe payments
+* French translations
 
-* Building automated test suites with **pytest**
-* Writing **unit, integration, API, smoke, and end-to-end tests**
-* Creating browser automation with **Playwright** and the **Page Object Model (POM)**
-* Running automated tests with **GitHub Actions**
-* Supporting multiple Python versions in CI
-* Measuring application performance with **Locust**
-* Enforcing code quality with **Ruff** and **Git hooks**
+---
 
-For a full overview of the testing strategy, see:
+# Roadmap: from store to social network
 
-**➡️ [tests/docs/README.md](tests/docs/README.md)**
+* **Profiles and build showcases:** members post their keyboard builds with photos, parts and sound tests
+* **Feed and follows:** follow other members and see their builds, reviews and comments
+* **API + React frontend:** expose the app through **Django REST Framework** and build the social features in **React**
+* Keep the store as a marketplace section inside the community
 
 ---
 
